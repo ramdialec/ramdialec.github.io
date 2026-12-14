@@ -68,7 +68,7 @@ nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--card)}
     <div>
       <span class="tag"><b></b>Recherche d'alternance — Expernet, Le Port</span>
       <h1>Corentin RAMDIALE</h1>
-      <p>Étudiant en 2<sup>e</sup> année de BTS SIO, option SLAM, à Saint-Denis (La Réunion). Je conçois des applications web en PHP, Laravel et SQL, et je m'intéresse aussi à l'infrastructure et à la cybersécurité.</p>
+      <p>Étudiant en 2e année de BTS SIO, option SLAM, à Saint-Denis (La Réunion). Je conçois des applications web en PHP, Laravel et SQL, et je m'intéresse aussi à l'infrastructure et à la cybersécurité.</p>
       <div class="btns">
         <a class="btn main" href="#projets">Voir mes projets</a>
         <a class="btn" href="#contact">Me contacter</a>
@@ -204,7 +204,6 @@ nav a:hover,nav a:focus-visible{color:var(--ink);background:var(--card)}
   <div class="wrap contact">
     <div>
       <h2>Contact</h2>
-      <p class="lead" style="margin:0">Une question sur un projet, une proposition d'alternance ou de stage ? Écrivez-moi, je réponds rapidement.</p>
     </div>
     <div class="mail">
       <small>Adresse e-mail</small>
@@ -254,7 +253,7 @@ const projects=[
   f:["Proxmox VE installé sur un HP ProDesk 400 G3 SFF (Pentium G4400, 16 Go de RAM)","Labo de hacking sur réseau isolé : Kali Linux et Metasploitable","Accès à distance sécurisé à mes services via Tailscale (VPN privé)"],
   s:['Proxmox VE','Kali Linux','Metasploitable','Tailscale']}
 ];
-const steps=["Installation d'un rack serveur et de ses rails avec mon tuteur","Préparation d'un firmware à partir d'une image ISO sur clé USB bootable","Installation d'un système d'exploitation","Connexion aux serveurs avec PuTTY","Création d'un répertoire et attribution de permissions de groupe","Création d'un badge et d'une carte RH","Recherche documentaire sur les data centers"];
+const steps=["Installation d'un rack serveur et de ses rails avec mon tuteur","Préparation d'un firmware à partir d'une image ISO sur clé USB bootable","Installation d'un système d'exploitation","Connexion aux serveurs avec PuTTY","Création d'un répertoire et attribution de permissions de groupe", "Recherche documentaire sur les data centers"];
 const chips=a=>'<div class="chips">'+a.map(x=>'<span>'+x+'</span>').join('')+'</div>';
 document.getElementById('skills').innerHTML=skills.map(s=>'<div class="sk" style="--c:'+s.c+'"><h3>'+s.t+'</h3>'+chips(s.l)+'</div>').join('');
 document.getElementById('projects').innerHTML=projects.map(p=>'<article class="pj" style="--c:'+p.c+'"><div class="top"><span class="num">'+p.n+'</span><span class="kind">'+p.k+'</span></div><h3>'+p.t+'</h3>'+(p.r?'<span class="role">'+p.r+'</span>':'')+'<p>'+p.d+'</p><ul>'+p.f.map(x=>'<li>'+x+'</li>').join('')+'</ul>'+chips(p.s)+'</article>').join('');
